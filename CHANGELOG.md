@@ -2,6 +2,17 @@
 
 Semantic versioning applies. Breaking changes to the instruments (the eight-element anatomy, the review checklist, the hostile-case patterns or any of the templates) increment the major version. New files, patterns or worked examples increment the minor version. Corrections increment the patch version.
 
+## v1.8.0 (2026-12-06)
+
+Minor release. One new section in an exposition. Written with Claude, approved by Michael Paik. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required. Minor and not patch because the section adds a stated rationale and two sources; nothing is corrected.
+
+- `05-where-precision-belongs.md`, new section Why behavior has to be observed, after What language models changed. Convergence point 3 said that testing cannot exhaust the cases and attributed the reason to the 2016 essay. The section gives the reason from two sources kept apart: computational irreducibility as Stephen Wolfram states it in *A New Kind of Science* (2002, chapter 12, section 6), a claim resting on a principle the book asserts, with the limits the book itself states; and Rice's theorem (1953), which is proved, with its scope. Five inferences follow, each tied to an existing consequence, element or pattern, and an Uncertainty paragraph says what neither source establishes. On Michael Paik's rulings of 3 December 2026: no standalone entry, computational irreducibility only, Rice's theorem as the formal anchor, and Wolfram's wider claims about physics left out. On his rulings of 6 December 2026: the 2002 book is the source cited, the section stands as its own section and inference 2 is kept.
+- Inference 2 says something the file did not say before: a permission set, a scope, a gate and a limit cannot express general computation, so their behavior can be settled by inspection, which is a second reason for putting the precise form in those artifacts. It adds no element, pattern, rule of use or checklist question.
+- Pointers: one sentence each in `01-specification-anatomy.md` (Evidence), `03-hostile-case-checklist.md` (Running the pass) and convergence point 3 of 05.
+- Sources in 05: the *A New Kind of Science* section, cited at the publisher's own address, and Rice (1953), both discussed without quotation; and one item of further viewing that no claim relies on, an interview with Wolfram published on YouTube on 30 November 2026.
+- Not read, and not cited: Wolfram's *What Ultimately Is There?* (Wolfram Media, 2026), whose contents list has a chapter titled Computational Irreducibility. Verification of Rice (1953): the paper was read through a retrieval of the publisher's PDF; the journal's landing page, to which the DOI resolves, showed a connection check on 6 December 2026 and was not read in a browser.
+- Headers of `01`, `03` and `05`, README version table, How to Cite and `CITATION.cff` to v1.8.0 under the header rule; every other file is unchanged byte for byte.
+
 ## v1.7.1 (2026-11-26)
 
 Patch release: pointers only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.

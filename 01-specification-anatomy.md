@@ -1,6 +1,6 @@
 # The Anatomy of a Computational Specification
 
-Part of [Computational Drafting](README.md) · v1.5.1 · 2026-10-24, Korea Standard Time (KST)
+Part of [Computational Drafting](README.md) · v1.8.0 · 2026-12-06, Korea Standard Time (KST)
 
 A computational specification states eight elements. Each is presented here in the same four-part form: what it is, its legal ancestor, its technical expression and the characteristic failure when it is missing. The order is deliberate. Elements one and two establish who wants what and who may act. Elements three through five bound the field of action. Elements six through eight make the action inspectable, interruptible and acceptable.
 
@@ -58,7 +58,7 @@ The elements may live in one artifact or several: a contract, a policy, a system
 
 ## 6. Evidence
 
-**What it is.** What must be preserved so the decision can be reconstructed: inputs, the instruction version in force, the action taken, the approvals given and the exception record. Evidence is specified before the event, because after the event the only evidence is whatever happened to survive.
+**What it is.** What must be preserved so the decision can be reconstructed: inputs, the instruction version in force, the action taken, the approvals given and the exception record. Evidence is specified before the event, because after the event the only evidence is whatever happened to survive. Why a review of the specification before deployment cannot stand in for this record is set out in [05-where-precision-belongs.md](05-where-precision-belongs.md), under Why behavior has to be observed.
 
 **Legal ancestor.** Books-and-records obligations, audit rights, litigation-hold discipline. The law has always known that an unrecorded decision is indistinguishable from an unauthorized one.
 
