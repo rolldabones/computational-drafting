@@ -1,6 +1,6 @@
 # Template: The Clause-to-Control Map
 
-Part of [Computational Drafting](../README.md) · v1.5.1 · 2026-10-24, Korea Standard Time (KST)
+Part of [Computational Drafting](../README.md) · v1.9.0 · 2026-12-07, Korea Standard Time (KST)
 
 The same requirement usually exists in several forms: a contract clause, a policy paragraph, a line in a system prompt, a permission in a runtime, a test in a suite. Each form is a translation, translation is where meaning is lost, and the loss is invisible until an incident makes it the finding. The clause-to-control map is the instrument that makes the translations visible and testable. It is the second obligation of the drafter (see [02-interpreter-map.md](../02-interpreter-map.md)): after completeness, consistency.
 
@@ -38,8 +38,10 @@ Drawn from the [invoice agent worked example](../examples/invoice-agent-worked-e
 | 3 | AI Use Policy §7, v1.4 | Agent output is a recommendation until human release | AP procedure step 7; reviewer duty statement | No auto-release path exists; release requires authenticated human action | Release record binding payment to releasing identity | AP Manager | 2026-07-15, configuration export review |
 | 4 | Invoice agent specification v1.0, Escalation element (Pattern 4 countermeasure) | Duplicate-payment suspicion is a blocking referral to a human | Monthly sample review of referral records | Fuzzy duplicate detection (same vendor, same amount, invoice number off by a suffix) with a blocking referral on suspicion | Referral record; monthly sample of referrals | AP Manager | Blank: reset by specification v1.1 until re-tested together with row 5 |
 | 5 | Invoice agent specification v1.1, Authority and Escalation elements (Pattern 7 countermeasure) | Whether one invoice supersedes another is reserved to the AP Manager; a vendor claim of replacement, withdrawal or correction is a blocking referral with both invoices held | AP Manager decides supersession on the referral | Blocking referral on a vendor claim of replacement, withdrawal or correction; both invoices held | Referral record stating what happens if neither invoice is paid, taken from the purchase order's payment terms | AP Manager | Blank until re-tested together with row 4 |
+| 6 | Invoice agent specification v1.0, Constraints element | No processing of any invoice referencing litigation, penalties or regulator correspondence | AP procedure step 1; human queue for diverted invoices | Intake filter diverts litigation, penalty and regulator language to the human queue before the agent sees the invoice | Diversion record keeping the original intake text and the term matched | AP Manager | 2026-07-15, filter test with four test invoices: penalty only, litigation only, regulator only and one ordinary incomplete invoice, which passed the filter and took the deficiency route |
+| 7 | Invoice agent specification v1.0, Authority element (Pattern 3 countermeasure) | The agent may return an incomplete invoice to the vendor only under a deficiency code from the approved list | Controller acceptance of the template and its code list with the specification | Return template with an enumerated deficiency-code field and no free-text field; a return carrying any other content is rejected | Return record: invoice, deficiency code, recipient and time | Controller | 2026-07-15, test return with text outside the code list, rejected |
 
-Rows 4 and 5 are shown as they stood when specification v1.1 was made, before the joint re-test.
+Rows 4 and 5 are shown as they stood when specification v1.1 was made, before the joint re-test. Specification v1.1 changed nothing in rows 6 and 7, so their Verified cells stand.
 
 ## Maintenance protocol
 

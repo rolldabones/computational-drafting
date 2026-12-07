@@ -1,6 +1,6 @@
 # Proof-Carrying Analysis
 
-Part of [Computational Drafting](README.md) · v1.6.3 · 2026-11-26, Korea Standard Time (KST)
+Part of [Computational Drafting](README.md) · v1.9.0 · 2026-12-07, Korea Standard Time (KST)
 
 The first four files of this repository govern the instruction. This one governs what comes back.
 
@@ -51,7 +51,7 @@ Order the rows so that no claim depends on a later one. If that ordering cannot 
 
 The record requires an entry for contrary authority, conflicting evidence, applicable exception or the strongest available objection.
 
-An empty cell means one thing only: searched, none found, on this date, by this method. It never means nobody looked. The distinction is the whole control. Generative systems are agreeable by construction and will assemble a supporting case on request without volunteering that a better one runs the other way, and human reviewers under time pressure exhibit the same behavior for different reasons.
+The cell is never left empty. Where nothing was found, the entry says so: None, with what was searched, on what date and by what method. An empty cell is unfinished work, because a blank that stands for a completed search cannot be told from a blank nobody filled in. The distinction is the whole control. Generative systems are agreeable by construction and will assemble a supporting case on request without volunteering that a better one runs the other way, and human reviewers under time pressure exhibit the same behavior for different reasons.
 
 In legal work the exception frequently decides the outcome, so exception-first validation is not a refinement of the review. It is the review.
 

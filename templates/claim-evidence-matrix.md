@@ -1,6 +1,6 @@
 # Template: The Claim-Evidence Matrix
 
-Part of [Computational Drafting](../README.md) · v1.5.1 · 2026-10-24, Korea Standard Time (KST)
+Part of [Computational Drafting](../README.md) · v1.9.0 · 2026-12-07, Korea Standard Time (KST)
 
 An AI-assisted analysis arrives as continuous prose in a confident register. Inside it sit twenty or thirty separable claims, of which two or three carry the conclusion, and nothing on the surface distinguishes the claim that was checked against a primary source from the claim the model supplied because the sentence needed a subject. The claim-evidence matrix separates them. It is the output-side counterpart to the [clause-to-control map](clause-to-control-map.md): that instrument makes the translations of a requirement visible, this one makes the support for an assertion visible.
 
@@ -42,7 +42,7 @@ Column discipline:
 - **Support.** Enough for a reviewer to find it independently: issuer, instrument, section, version and date, plus the date it was retrieved. "The regulation" is not a citation. A model-generated summary of a source is not the source.
 - **Depends on.** The row numbers this claim stands on. A material claim depending on nothing is either a premise, which belongs in Section 0, or an assertion nobody has traced.
 - **Status.** Verified, Inferred, Disputed, Unverified or Superseded, with no sixth value. Anything a model produced is Unverified until a human opens the source.
-- **Counterauthority or conflict.** Contrary authority, conflicting evidence, an applicable exception or the strongest objection. An empty cell means searched, none found, on this date, by this method. It never means nobody looked.
+- **Counterauthority or conflict.** Contrary authority, conflicting evidence, an applicable exception or the strongest objection. The cell is never left empty. Where nothing was found it says None, with what was searched, the date and the method. An empty cell is unfinished work.
 - **Confidence and reversal trigger.** Calibrated confidence plus the specific event that would change the answer. Confidence without a trigger is decoration.
 - **Owner.** A named person who answers for the row staying true. Rows without owners drift.
 
@@ -82,11 +82,13 @@ Fictitious and illustrative. The question: whether a vendor may add a subprocess
 | # | Claim, as asserted | Type | Support | Depends on | Status | Counterauthority or conflict | Confidence and reversal trigger | Owner |
 |---|---|---|---|---|---|---|---|---|
 | 1 | The executed DPA is version 2 dated 3 March 2025 | Fact | DPA execution copy, signature page, retrieved 6 Aug 2026 | | Verified | None. Searched the contract file 6 Aug 2026; no later amendment located | High; reverses on production of an executed amendment | Counsel |
-| 2 | Clause 8.3 permits subprocessor appointment on 30 days' written notice, subject to a client objection right | Rule | DPA v2 cl. 8.3, retrieved 6 Aug 2026 | 1 | Verified | Cl. 8.5 conditions the notice right on the register being current, which cuts against the plain reading of 8.3 | High as to text; the interaction with 8.5 is claim 3 | Counsel |
-| 3 | Because the register was last updated in 2024, the 30-day notice route is unavailable and consent is required | Interpretation | Reasoning on cl. 8.3 with cl. 8.5; register export retrieved 6 Aug 2026 | 1, 2 | Disputed | Vendor asserts 8.5 is a reporting covenant rather than a condition; no authority located either way on this drafting | Moderate; reverses if the register was updated and the export is stale, which we have not confirmed with the vendor | Counsel |
-| 4 | Whether the client waived the objection by silence on two earlier appointments is not known | Uncertainty | No document located; question put to the account team 6 Aug 2026 | 2 | Unverified | None. Searched the contract file for an objection or waiver on the two earlier appointments 6 Aug 2026; none located | Low either way; reverses on the account team's answer to the question put 6 Aug 2026. Material: a course-of-dealing argument would defeat claim 3 | Account team |
+| 2 | Clause 8.3 permits subprocessor appointment on 30 days' written notice, subject to a client objection right | Rule | DPA v2 cl. 8.3, retrieved 6 Aug 2026 | 1 | Verified | Cl. 8.5 conditions the notice right on the register being current, which cuts against the plain reading of 8.3 | High as to text; the interaction with 8.5 is claim 4 | Counsel |
+| 3 | The vendor's subprocessor register was last updated in 2024 | Fact | Register export, last-updated field, retrieved 6 Aug 2026 | | Verified | None. Searched the contract file and the notice email for a later register 6 Aug 2026; none located. The vendor has not confirmed that the export is current | High as to the export; reverses on production of a later register | Counsel |
+| 4 | Clause 8.5 makes a current register a condition of the notice route in clause 8.3 | Interpretation | Reasoning on cl. 8.3 with cl. 8.5 | 2 | Disputed | Vendor asserts 8.5 is a reporting covenant rather than a condition. Searched the case law and the practitioner texts for this drafting 6 Aug 2026; no authority located either way | Moderate; reverses on authority that reads such a clause as a covenant | Counsel |
+| 5 | Whether the client waived the objection by silence on two earlier appointments is not known | Uncertainty | No document located; question put to the account team 6 Aug 2026 | 2 | Unverified | None. Searched the contract file for an objection or waiver on the two earlier appointments 6 Aug 2026; none located | Low either way; reverses on the account team's answer to the question put 6 Aug 2026. Material: a course-of-dealing argument would defeat claim 6 | Account team |
+| 6 | Treat the 30-day notice route as unavailable and require the vendor to obtain consent before appointing Subprocessor X | Recommendation | Claims 3 to 5; the unacceptable error in Section 0; alternative declined: letting the notice run and using the objection right in cl. 8.3, which concedes the route | 3, 4, 5 | Unverified | The vendor's reading of cl. 8.5 (claim 4); a waiver, if one is found (claim 5) | Moderate; reopens on a later register (claim 3), on authority for the vendor's reading (claim 4) or on a waiver (claim 5) | Counsel |
 
-Row 4 is the point of the instrument. In prose it would have been a subordinate clause near the end, or nothing at all.
+Row 5 is the point of the instrument. In prose it would have been a subordinate clause near the end, or nothing at all. Row 6 depends on it, so a waiver found later reopens the recommendation under rule of use 3, as a later register would through row 3.
 
 ---
 
