@@ -3,12 +3,12 @@
 *Good intentions do not compile. Specifications do.*
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 [www.grcskorea.com](https://www.grcskorea.com)
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.9.0 | 2026-12-07, Korea Standard Time (KST) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v1.9.1 | 2026-12-13, Korea Standard Time (KST) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 The table gives the repository's version. Each content file's header carries the version of the release that last changed it, the header rule this repository keeps by decision of 9 August 2026, so a file can read older than the repository without being stale.
 
@@ -146,7 +146,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Computational Drafting*, v1.9.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/computational-drafting
+> Paik, Son-U Michael. *Computational Drafting*, v1.9.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/computational-drafting
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -166,7 +166,7 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## About the Author
 
-Son-U Michael Paik is an attorney, AI auditor and governance architect with more than 25 years of experience designing risk and compliance systems for cross-border institutions in regulated, high-stakes sectors across Asia, Europe and the United States. He is the former General Counsel of BABL AI, a global AI audit provider, and Founder and Chief Executive Officer of GRC Solutions Korea. He holds a Juris Doctor from Columbia Law School, a Master of Business Administration from the Yale School of Management and a Bachelor of Arts in Economics from Syracuse University, is admitted to the New York Bar and holds AI audit certifications from BABL AI and ForHumanity, including certifications under the EU AI Act, GDPR and the Digital Services Act.
+Son-U Michael Paik is an attorney, AI auditor and governance architect with more than 25 years of experience designing risk and compliance systems for cross-border institutions in regulated, high-stakes sectors across Asia, Europe and the United States. He is the former General Counsel of BABL AI, a global AI audit provider, and the Founder of GRC Solutions Korea. He holds a Juris Doctor from Columbia Law School, a Master of Business Administration from the Yale School of Management and a Bachelor of Arts in Economics from Syracuse University, is admitted to the New York Bar and holds AI audit certifications from BABL AI and ForHumanity, including certifications under the EU AI Act, GDPR and the Digital Services Act.
 
 **GRC Solutions Korea:** [www.grcskorea.com](https://www.grcskorea.com)
 **LinkedIn:** [linkedin.com/in/sonupaik](https://linkedin.com/in/sonupaik)

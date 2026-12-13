@@ -2,6 +2,14 @@
 
 Semantic versioning applies. Breaking changes to the instruments (the eight-element anatomy, the review checklist, the hostile-case patterns or any of the templates) increment the major version. New files, patterns or worked examples increment the minor version. Corrections increment the patch version.
 
+## v1.9.1 (2026-12-13)
+
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No instrument changes. Prepared with Claude, approved by Michael Paik.
+
+- **README credit line:** "CEO, GRC Solutions Korea" now reads "Founder, GRC Solutions Korea".
+- **README, About the Author:** "Founder and Chief Executive Officer of GRC Solutions Korea" now reads "the Founder of GRC Solutions Korea".
+- README version table, How to Cite and `CITATION.cff` to v1.9.1 in lockstep. No other file is touched, so every file header stays at the release in which that file last changed.
+
 ## v1.9.0 (2026-12-07)
 
 Minor release. Four corrections, the findings of the monthly repository review of 7 December 2026 (commit b065b78), on Michael Paik's rulings of that day. Prepared with Claude, approved by Michael Paik. Minor and not patch because rule 4 of `06-earned-enforcement.md` gains a stated boundary and the claim-evidence matrix changes what an empty cell means. Not major: the new cell rule is the practice every worked row in this repository already followed, so no worked record reads differently under it, and no column of any template changes. The month's second release, shipped the day the review was read, on Michael Paik's ruling.
