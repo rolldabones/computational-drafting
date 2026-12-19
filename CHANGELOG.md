@@ -2,9 +2,16 @@
 
 Semantic versioning applies. Breaking changes to the instruments (the eight-element anatomy, the review checklist, the hostile-case patterns or any of the templates) increment the major version. New files, patterns or worked examples increment the minor version. Corrections increment the patch version.
 
+## v1.9.2 (2026-12-19)
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No instrument changes. A further December release, as an exception to one release per repository per month.
+
+- **`CHANGELOG.md`:** the credit line is removed from earlier entries. Nothing else in them changes.
+- README version table, How to Cite and `CITATION.cff` to v1.9.2.
+
 ## v1.9.1 (2026-12-13)
 
-Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No instrument changes. Prepared with Claude, approved by Michael Paik.
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO. No instrument changes.
 
 - **README credit line:** "CEO, GRC Solutions Korea" now reads "Founder, GRC Solutions Korea".
 - **README, About the Author:** "Founder and Chief Executive Officer of GRC Solutions Korea" now reads "the Founder of GRC Solutions Korea".
@@ -12,7 +19,7 @@ Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his 
 
 ## v1.9.0 (2026-12-07)
 
-Minor release. Four corrections, the findings of the monthly repository review of 7 December 2026 (commit b065b78), on Michael Paik's rulings of that day. Prepared with Claude, approved by Michael Paik. Minor and not patch because rule 4 of `06-earned-enforcement.md` gains a stated boundary and the claim-evidence matrix changes what an empty cell means. Not major: the new cell rule is the practice every worked row in this repository already followed, so no worked record reads differently under it, and no column of any template changes. The month's second release, shipped the day the review was read, on Michael Paik's ruling.
+Minor release. Four corrections, the findings of the monthly repository review of 7 December 2026 (commit b065b78), on Michael Paik's rulings of that day. Minor and not patch because rule 4 of `06-earned-enforcement.md` gains a stated boundary and the claim-evidence matrix changes what an empty cell means. Not major: the new cell rule is the practice every worked row in this repository already followed, so no worked record reads differently under it, and no column of any template changes. The month's second release, shipped the day the review was read, on Michael Paik's ruling.
 
 - **Who sends the vendor notice.** `examples/invoice-agent-worked-example.md` grants the agent one autonomous action, returning an incomplete invoice to a vendor, and rule 4 of `06-earned-enforcement.md` reserved publishing to a counterparty to a person with no exception, so the two files gave opposite answers. Rule 4 now reserves publishing "outside a form fixed and approved in advance", as it already reserved moving money "outside a limit tested in advance", and says what such a form is: the person who holds the reserved decision has approved everything it can say before the system can send it, and the record shows that approval and each notice sent under it; a field the system composes takes the notice back to rung five. The line is this repository's own and is not attributed to the reservation rule 4 follows. The worked example says under Pattern 3 why its notice qualifies once the free-text field is gone and names the residual (the choice of code); its Authority element points there. `templates/clause-to-control-map.md` gains row 7 for the notice.
 - **Penalty invoices.** The worked example's Constraints barred invoices referencing litigation, penalties or regulator correspondence and claimed a runtime mirror for each constraint, while the intake filter and the Escalation list named litigation and regulator language only. Both now name penalties, and the map gains row 6 for the intake filter, with the test that shows each of the three kinds diverted and an ordinary incomplete invoice passed.
@@ -23,7 +30,7 @@ Minor release. Four corrections, the findings of the monthly repository review o
 
 ## v1.8.0 (2026-12-06)
 
-Minor release. One new section in an exposition. Written with Claude, approved by Michael Paik. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required. Minor and not patch because the section adds a stated rationale and two sources; nothing is corrected.
+Minor release. One new section in an exposition. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required. Minor and not patch because the section adds a stated rationale and two sources; nothing is corrected.
 
 - `05-where-precision-belongs.md`, new section Why behavior has to be observed, after What language models changed. Convergence point 3 said that testing cannot exhaust the cases and attributed the reason to the 2016 essay. The section gives the reason from two sources kept apart: computational irreducibility as Stephen Wolfram states it in *A New Kind of Science* (2002, chapter 12, section 6), a claim resting on a principle the book asserts, with the limits the book itself states; and Rice's theorem (1953), which is proved, with its scope. Five inferences follow, each tied to an existing consequence, element or pattern, and an Uncertainty paragraph says what neither source establishes. On Michael Paik's rulings of 3 December 2026: no standalone entry, computational irreducibility only, Rice's theorem as the formal anchor, and Wolfram's wider claims about physics left out. On his rulings of 6 December 2026: the 2002 book is the source cited, the section stands as its own section and inference 2 is kept.
 - Inference 2 says something the file did not say before: a permission set, a scope, a gate and a limit cannot express general computation, so their behavior can be settled by inspection, which is a second reason for putting the precise form in those artifacts. It adds no element, pattern, rule of use or checklist question.
@@ -34,14 +41,14 @@ Minor release. One new section in an exposition. Written with Claude, approved b
 
 ## v1.7.1 (2026-11-26)
 
-Patch release: pointers only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik.
+Patch release: pointers only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions.
 
 - **README, Part of the ecosystem:** the 3 archived neighbors are marked "archived edition", with one sentence pointing to DISPOSITION.md. No file of the discipline changes.
 - README version table, How to Cite and `CITATION.cff` to v1.7.1 under the header rule; every other file keeps its own version. No file is added, removed, renamed or moved.
 
 ## v1.7.0 (2026-11-26)
 
-Minor release. The brief for a text-and-code clause no longer recommends deemed release. Account review of 10 November 2026, High finding CSV row 851 (ruling #52 and Q5, accepted by Michael Paik that day: out of the default, kept only as an option labeled outside the doctrine, limited to reversible functions with escalation to a named superior); the rule for silence that replaces it is his ruling of 26 November 2026. Prepared with Claude, approved by Michael Paik. Minor and not patch because a recommended default of the brief changes; no template, checklist or pattern changes.
+Minor release. The brief for a text-and-code clause no longer recommends deemed release. Account review of 10 November 2026, High finding CSV row 851 (ruling #52 and Q5, accepted by Michael Paik that day: out of the default, kept only as an option labeled outside the doctrine, limited to reversible functions with escalation to a named superior); the rule for silence that replaces it is his ruling of 26 November 2026. Minor and not patch because a recommended default of the brief changes; no template, checklist or pattern changes.
 
 - `05-where-precision-belongs.md`, C3. Until v1.6.3, if the named person neither released a held function nor refused with reasons and referred the refusal within a fixed period, release was deemed given. DOCTRINE.md section 3.1 allows three outcomes at confirmation (confirm; refuse; amend and confirm) and no fourth, and release by silence was a fourth, stated as the brief's default. Now silence past the period is a refusal, which the implementer may refer under S6, and the function stays held until the named person or the expert decides.
 - C3, the option. Deemed release survives in square brackets, the brief's form for a point the parties may take: only for a function that can execute no irreversible action, only after the implementer has notified a named superior of the named person, and only after a further fixed period in which neither has released or refused. The clause says that the option departs from the doctrine.
@@ -52,7 +59,7 @@ Minor release. The brief for a text-and-code clause no longer recommends deemed 
 
 ## v1.6.3 (2026-11-26)
 
-Patch release. Two doctrine corrections in one paragraph. Account review of 10 November 2026, High findings, accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release. Two doctrine corrections in one paragraph. Account review of 10 November 2026, High findings, accepted by Michael Paik that day (`account-maintenance/reviews/2026-11-10/Recommended_Rulings_Account_v0.2.md`); worked ahead of the repository's rotation slot on his ruling of 26 November 2026.
 
 - `04-proof-carrying-analysis.md`, the paragraph on the three doctrines (CSV rows 852 and 853, rulings #50 and #51). The paragraph said that Informed Intent "requires the frame before the prompting" and listed the frame's five items, which are this file's instrument and not the doctrine's four elements (purpose, authority, boundaries, exit); it now says the doctrine is served by the frame and that the list is the file's own. It said that Slow AI "is met by the decomposition itself" and named two of the three tests; it now says the decomposition supports the explained and audited tests and does not by itself meet the doctrine, whose tests are conjunctive. The three section 8 sentence forms in the paragraph are unchanged, and no instrument, template or example changes.
 - Not in this release: CSV row 851 (ruling #52 and Q5), deemed release in `05-where-precision-belongs.md`. Taking it out of the default changes clause C3 and what happens on silence, which is a drafting question put to Michael Paik before any edit.
@@ -60,7 +67,7 @@ Patch release. Two doctrine corrections in one paragraph. Account review of 10 N
 
 ## v1.6.2 (2026-11-09)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - README version table, How to Cite and `CITATION.cff` to v1.6.2 under the header rule; every other file is unchanged byte for byte.
@@ -68,11 +75,11 @@ Patch release. Train D of the improvement rotation (review of 24 October 2026). 
 ## v1.6.1 (2026-11-04)
 
 - `06-earned-enforcement.md`, Sources: the Ayres and Braithwaite citation gains its chapter, chapter 2, The Benign Big Gun, read from the publisher's contents page on 4 November 2026; the v1.6.0 line cited the book without a pinpoint. No claim changes. Found by the session's critical read after v1.6.0 shipped, on Michael Paik's ruling of the same day (`account-maintenance/DECISIONS.md`).
-- Header of `06-earned-enforcement.md`, README version table, How to Cite and `CITATION.cff` to v1.6.1 under the header rule. Every other file is unchanged byte for byte. Prepared with Claude, approved by Michael Paik.
+- Header of `06-earned-enforcement.md`, README version table, How to Cite and `CITATION.cff` to v1.6.1 under the header rule. Every other file is unchanged byte for byte.
 
 ## v1.6.0 (2026-11-04)
 
-New exposition. Written with Claude, approved by Michael Paik. No instrument file changes: the anatomy stays at eight elements (the author's ruling of 12 October 2026), and the checklist, the patterns and the templates require what they required.
+New exposition. No instrument file changes: the anatomy stays at eight elements (the author's ruling of 12 October 2026), and the checklist, the patterns and the templates require what they required.
 
 - **06-earned-enforcement: how strictly a rule is enforced, and what moves it.** Five questions turn a ritual into a rule a mechanism can enforce (the ritual, the scarcity, whether it is still real, the checkable rule and the machinery of trigger, evidence, action, owner and appeal). A five-rung ladder, value, instruction, reminder, hard block and human-owned decision, maps each rung to the interpreter that supplies it, the artifact that carries it and the element it serves, so that a climb is a change to a named artifact and blanks the Verified cell of the map row that carries the rule. Four rules of use: default down to the lightest rung that protects the scarcity; climb one rung on an observed and named failure, never on an anticipated one; every rung above instruction carries a sunset and lapses unless renewed on evidence; five classes of action are reserved to the human rung whatever the mechanism's record. The appeal is placed beside Exceptions and Escalation as a third path, after the fact and by another person. The worked example's three rungs are named.
 - **Occasion and credit.** Nate B. Jones's Executive Briefing of 12 July 2026 (UTC), "AI-Native Companies Run on Code: 15 Rules for Operators", credited by its public page: the post is paid, the companion worksheet is members-only and is neither cited nor linked, nothing from either is reproduced and no companion video was located. The ladder's shape, the five questions, the earned rung, the sunset and the appeal are his; the mapping to interpreters and elements, the rules of use and the test are this repository's. Ayres and Braithwaite's enforcement pyramid (1992) is cited as the older form of the idea. Under express reopening of the no-further-additions rule, on Michael Paik's ruling of 4 November 2026 (`account-maintenance/DECISIONS.md`), conditional on a public anchor, which was located the same day.
@@ -82,11 +89,11 @@ New exposition. Written with Claude, approved by Michael Paik. No instrument fil
 ## v1.5.3 (2026-11-03)
 
 - README: one sentence under the version table states this repository's header rule, so that a file whose header reads older than the repository does not look stale. No content file changed; under the header rule their headers stay as they are.
-- README version table, How to Cite and `CITATION.cff` to v1.5.3. Train C of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+- README version table, How to Cite and `CITATION.cff` to v1.5.3. Train C of the improvement rotation (review of 24 October 2026).
 
 ## v1.5.2 (2026-10-26)
 
-Correction to the brief in `05-where-precision-belongs.md`. Changes made with Claude, approved by Michael Paik. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required.
+Correction to the brief in `05-where-precision-belongs.md`. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required.
 
 - **The brief for a text-and-code clause, restated.** The eleven points become a short operative clause (C1 to C5: terms, precedence, hold and release, the election that the code governs, cure and remedy) and a procedural schedule (S1 to S8: roles, tests, the deployment gate, detection, release triggers, referrals, the cure period, records and internal policies), so that counsel can check each part on its own. A working clause drafted from the v1.5.1 brief reached 3,590 words; five independent checks of that clause on 24 October 2026 traced 23 gaps to the brief itself, and counsel approved the clause as a working draft the same day. The restated brief closes all 23 and takes its defaults from that approved clause. Among them: the election required a version passing tests that encode the text it displaces, and now excludes the elected requirement's own tests and requires the initial tests to exist; "code" reached only deployed versions; a held function counted as a divergence; the lock froze the whole code rather than the component that implements the requirement; an amendment had no conformance date; deemed release could loop, and a refusal now holds only with reasons and a referral; the detection routes of consequence 2 (acceptance sampling, map re-verification, the evidence record) were missing; and where both parties issue the text no principal was named.
 - **Two notes for counsel added after the schedule:** the governing law on which deemed release and the expert's determination depend, and where the brief departs from the doctrine (deemed release returns a function to service without a decision; the named human still answers). Neither takes a position on any jurisdiction.
@@ -95,7 +102,7 @@ Correction to the brief in `05-where-precision-belongs.md`. Changes made with Cl
 
 ## v1.5.1 (2026-10-24)
 
-Corrections and pointers following v1.5.0. Changes made with Claude, approved by Michael Paik. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required.
+Corrections and pointers following v1.5.0. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required.
 
 - **03-hostile-case-checklist, closing sentence.** "It is guaranteed to fail in a way somebody imagined, which is the most that drafting can promise" claimed more than a pass can deliver: no pass can guarantee that every failure is one somebody imagined. The sentence now states what the pass delivers: the failures somebody imagined have been drafted against. `05-where-precision-belongs.md` already restated it in that form, and no other file in the account quotes or restates it.
 - **Pointers to the usage rules in 05.** Three instrument files gain one sentence each naming where 05 sets out the rule that bears on them: `01-specification-anatomy.md`, Precedence (consequence 2); `templates/clause-to-control-map.md`, after the column discipline (consequences 1 and 2); `templates/claim-evidence-matrix.md`, beside the pointer to 04 (consequence 3). Each pointer is conditional and says where a rule is set out. None adds an element, a column, a field, a rule of use or a checklist question, so the release is a patch.
@@ -105,7 +112,7 @@ Corrections and pointers following v1.5.0. Changes made with Claude, approved by
 
 ## v1.5.0 (2026-10-24)
 
-New exposition. Written with Claude, approved by Michael Paik. No instrument file changes. `05-where-precision-belongs.md` adds rules for using the clause-to-control map, the Precedence element and the claim-evidence matrix, an eleven-point drafting brief for a text-and-code clause and a hypothetical worked translation. The instrument files do not yet point to it.
+New exposition. No instrument file changes. `05-where-precision-belongs.md` adds rules for using the clause-to-control map, the Precedence element and the claim-evidence matrix, an eleven-point drafting brief for a text-and-code clause and a hypothetical worked translation. The instrument files do not yet point to it.
 
 - **05-where-precision-belongs: where the precise, machine-readable form of a rule belongs.** Stephen Wolfram's 2016 essay "Computational Law, Symbolic Discourse and the AI Constitution" proposed that the symbolic form be the primary representation of a contract, with prose a means of producing it. The file records where the discipline converges with that proposal and where it divides. Precision belongs in the artifact read by the interpreter that must not be allowed a second reading, which in most deployments is the runtime; the precise form is tested against a reference that the authorizing party (the principal or, where the specification answers to another's rule, that rule's issuer or the person with authority to interpret it) approved and that the translator did not write. It draws five drafting consequences and sets out an eleven-point drafting brief, with recommended defaults, of what a text-and-code clause must settle. It also works a hypothetical translation of the invoice agent's United States dollar (USD) 10,000 threshold as an abbreviated Section 0 and six claim-evidence rows. The author read the essay after the discipline was built; the file records the two as independent work.
 - **Usage rules recorded.** Three of the five consequences add rules for using existing instruments without changing the instrument files: obligation and control are kept as independently authored forms (consequence 1); Precedence states which form governs when they diverge, and on a divergence detected through conformance tests, Acceptance, the clause-to-control map or Evidence, the affected function is held in a state named in advance until a named human releases it (consequence 2); a translation of prose into code is recorded as an Interpretation claim, owned by a person with authority to interpret the source and carried into Section 3 until that person adopts it, with the code's conformance recorded as a separate Inference (consequence 3). The worked translation is labeled hypothetical and amends neither the worked example nor the map.
@@ -117,7 +124,7 @@ New exposition. Written with Claude, approved by Michael Paik. No instrument fil
 
 ## v1.4.4 (2026-10-20)
 
-Corrections from the independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required.
+Corrections from the independent review of 20 October 2026. No instrument changes: the anatomy, the checklist, the patterns and the templates require what they required.
 
 - **Legal accuracy (CDR-01).** `01-specification-anatomy.md`, Constraints, legal ancestor: the security interest does not make a disposition ineffective. It survives the disposition and follows the collateral (Uniform Commercial Code (UCC) §9-315(a)(1)), and a contractual prohibition does not stop the transfer taking effect (UCC §9-401(b)).
 - **Doctrine compressions (CDR-02, CDR-03, CDR-08, CDR-16, CDR-19, X-01).** `04-proof-carrying-analysis.md` no longer frames Slow AI as a tempo, and each of its three doctrine sentences now carries the DOCTRINE.md section 8 sentence form verbatim. The README maps Informed Intent to elements one, two, three and seven, names the five authorizer conditions in the section 8 list form, says "the four elements of Informed Intent" and calls definition-of-done an acceptance method rather than a doctrine. Loop step 1 of `00-quick-start.md` now tests the principal against the five authorizer conditions.
