@@ -2,6 +2,14 @@
 
 Semantic versioning applies. Breaking changes to the instruments (the eight-element anatomy, the review checklist, the hostile-case patterns or any of the templates) increment the major version. New files, patterns or worked examples increment the minor version. Corrections increment the patch version.
 
+## v1.9.3 (2026-12-24)
+
+Patch release, on Michael Paik's rulings of 7, 18 and 22 December 2026 (KST). A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.
+
+- **The Depends on column** (`templates/claim-evidence-matrix.md`): a fact or a rule read directly from the record stands on no row, and its cell says Record. A blank there could not be told from a cell nobody filled in. The four cells concerned, two in the template's worked fragment and two in `05-where-precision-belongs.md`, now say Record. No column is added.
+- **`04-proof-carrying-analysis.md`, Where this sits:** the frame is named as Section 0 of the claim-evidence matrix, and one phrase is made readable.
+- **README:** the author line follows the website's wording. Headers of the three files above, README version table, How to Cite and `CITATION.cff` to v1.9.3 under the header rule.
+
 ## v1.9.2 (2026-12-19)
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. No instrument changes. A further December release, as an exception to one release per repository per month.
