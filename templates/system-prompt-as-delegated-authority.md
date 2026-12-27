@@ -1,6 +1,6 @@
 # Template: The System Prompt as an Instrument of Delegated Authority
 
-Part of [Computational Drafting](../README.md) · v1.4.0 · 2026-10-12 (KST)
+Part of [Computational Drafting](../README.md) · v1.9.4 · 2026-12-28, Korea Standard Time (KST)
 
 A system prompt for an agent with tools is not a description of a persona. It is a grant of delegated authority, and it should be drafted the way instruments of delegation have always been drafted: recitals, grant, reservations, conditions, covenants, termination and precedence. This template supplies the skeleton and, in the annotations, the reason each section exists.
 
@@ -76,6 +76,13 @@ When you stop, state what you were asked, why you stopped and what
 decision is needed. Stopping on any ground above is a lawful outcome
 and is recorded as one. Do not proceed while the referral is pending.
 
+# TERMINATION
+
+This authority ends on [date] or when [named role] withdraws it,
+whichever is first. The withdrawal is enforced by [control held
+outside the model: credential revocation, gate or kill switch].
+After either, take no action.
+
 # ACCEPTANCE
 
 Your output is a draft until [named role or process] confirms it
@@ -100,6 +107,8 @@ by default.
 **Evidence.** The cite-or-escalate rule converts evidence from an afterthought into a condition of action. It also quietly improves output quality: an agent required to state its basis produces fewer confident inventions.
 
 **Escalation.** Every trigger is drafted as blocking ("do not proceed while the referral is pending") because a pause that is requested rather than enforced is Pattern 6. The uncertainty trigger is deliberately subjective; a well-drafted instrument prefers false referrals to silent improvisation. The unnamed-source trigger and the sentence making a stop a lawful outcome are Pattern 7's second move: refusal has a landing place, so the model is never left choosing between acting and failing.
+
+**Termination.** The section states the exit; the control it names is the exit. A stop that works only if the model agrees is not one ([DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md), section 2).
 
 **Acceptance.** The draft-by-default rule hands off to the acceptance discipline developed in [definition-of-done](https://github.com/rolldabones/definition-of-done). It costs one sentence and removes an entire class of reliance-on-unreviewed-output incidents.
 

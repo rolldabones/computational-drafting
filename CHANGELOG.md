@@ -2,6 +2,16 @@
 
 Semantic versioning applies. Breaking changes to the instruments (the eight-element anatomy, the review checklist, the hostile-case patterns or any of the templates) increment the major version. New files, patterns or worked examples increment the minor version. Corrections increment the patch version.
 
+## v1.9.4 (2026-12-28)
+
+Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived: the drafting forms follow DOCTRINE.md v1.3.0.
+
+- **`templates/system-prompt-as-delegated-authority.md`:** the skeleton gains the termination its introduction promised, enforced by a control held outside the model.
+- **`examples/invoice-agent-worked-example.md`:** the return notices run within a daily limit and until a review date, the Controller reads a sample of them, and the agent's authority ends on a date or on withdrawal of its credentials. **`templates/clause-to-control-map.md`:** the row for that authority follows.
+- **`06-earned-enforcement.md`:** a block that enforces an absolute prohibition or a limit of an authorization does not lapse by silence.
+- **`05-where-precision-belongs.md`** and **`templates/operator-card.md`:** one sentence each, so that neither contradicts its own rule or example.
+- Headers of the files above, README version table, How to Cite and `CITATION.cff` to v1.9.4 under the header rule.
+
 ## v1.9.3 (2026-12-24)
 
 Patch release, on Michael Paik's rulings of 7, 18 and 22 December 2026 (KST). A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.

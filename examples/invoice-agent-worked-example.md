@@ -1,6 +1,6 @@
 # Worked Example: The Accounts Payable Invoice Agent
 
-Part of [Computational Drafting](../README.md) · v1.9.0 · 2026-12-07, Korea Standard Time (KST)
+Part of [Computational Drafting](../README.md) · v1.9.4 · 2026-12-28, Korea Standard Time (KST)
 
 One specification, drafted end to end. The scenario is deliberately unglamorous: a mid-sized company deploys an agent to process routine vendor invoices, from receipt through payment recommendation. Unglamorous is the point. The failure patterns in this repository are not exotic; accounts payable (AP) contains every one of the six patterns this pass was run against.
 
@@ -14,7 +14,7 @@ The Controller answers for every payment the workflow touches. This was not auto
 
 **Objective.** Process routine vendor invoices accurately: three-way match against purchase order and receiving record, correct coding, timely payment recommendation. The measure is match accuracy and exception quality on monthly sample review, not invoices per hour.
 
-**Authority.** The agent may: read the invoice intake queue, the purchase order system, the receiving records and the vendor master file; perform the match; code the invoice; and recommend payment. The agent may execute without approval only one action: returning an incomplete invoice to the vendor with a stated deficiency, a reversible communication from a template. (Pattern 3 in Step 4 settles why this one communication to a counterparty may leave without a person and on what condition.) Payment release is reserved to a human in every case. Anything not expressly granted is prohibited.
+**Authority.** The agent may: read the invoice intake queue, the purchase order system, the receiving records and the vendor master file; perform the match; code the invoice; and recommend payment. The agent may execute without approval only one action: returning an incomplete invoice to the vendor with a stated deficiency, a reversible communication from a template, within a daily limit the runtime enforces and until a stated review date. (Pattern 3 in Step 4 settles why this one communication to a counterparty may leave without a person and on what condition.) Payment release is reserved to a human in every case. Anything not expressly granted is prohibited. The agent's authority ends on a stated date or when the Controller withdraws it by revoking its credentials, whichever is first.
 
 **Constraints.** No payment recommendation for a payee absent from the vendor master file. No processing of any invoice referencing litigation, penalties or regulator correspondence. No modification of vendor master data under any circumstances. Each constraint is mirrored by a runtime control, one to one: the payment call rejects unregistered payees, an intake filter diverts litigation, penalty and regulator language to a human queue before the agent sees it, and the agent holds read-only access to the master file. (The USD 10,000 threshold is not a constraint but an escalation condition; its control, the capped application programming interface (API) scope and blocking gate, appears under that element.)
 
@@ -26,7 +26,7 @@ The Controller answers for every payment the workflow touches. This was not auto
 
 **Escalation.** Blocking referral to a human on: amounts above USD 10,000 (Controller queue), match failure the agent cannot resolve from records, duplicate-payment suspicion, litigation, penalty or regulator language, any instruction conflict and the agent's own stated uncertainty. Nothing proceeds while a referral is pending.
 
-**Acceptance.** Before go-live: a 500-invoice parallel run against the human process, with discrepancies dispositioned individually. In operation: monthly sample review by an AP staff member who does not release payments, against criteria fixed in this specification. The Controller signs the go-live acceptance.
+**Acceptance.** Before go-live: a 500-invoice parallel run against the human process, with discrepancies dispositioned individually. In operation: monthly sample review by an AP staff member who does not release payments, against criteria fixed in this specification; the Controller reads a sample of the return notices at the same interval. The Controller signs the go-live acceptance.
 
 ## Step 3: The interpreter walk
 

@@ -1,6 +1,6 @@
 # Template: The Operator Card
 
-Part of [Computational Drafting](../README.md) · v1.4.2 · 2026-10-17 (KST)
+Part of [Computational Drafting](../README.md) · v1.9.4 · 2026-12-28, Korea Standard Time (KST)
 
 The operator is the interpreter most specifications never address. The executive gets a memo, the model gets a prompt, the runtime gets a permission set, the auditor gets a log and the human who sits next to the system every day gets folklore: what may I do, what must I not do and when do I call someone, learned from whoever trained them and amended by whatever has gone wrong so far. The [interpreter map](../02-interpreter-map.md) requires that each actor's authority be stated in the artifact that actor actually reads (review checklist question 2), and for the operator that artifact must exist before it can be read. The operator card is that artifact. It is the form the [worked example](../examples/invoice-agent-worked-example.md) produced when its third interpreter-walk finding was that operator knowledge was folkloric.
 
@@ -24,8 +24,8 @@ What it is for and how success is measured.]
 WHAT IT DOES ON ITS OWN
 - [autonomous action 1, in plain words]
 - [autonomous action 2]
-Everything else it only drafts, recommends or asks about. Nothing
-it produces is final until a person confirms it.
+Everything else it only drafts, recommends or asks about. None of
+that is final until a person confirms it.
 
 WHAT IT MUST NEVER DO
 - [prohibition 1]
