@@ -1,6 +1,6 @@
 # Quick Start: The Minimal Drafting Loop
 
-Part of [Computational Drafting](README.md) · v1.4.4 · 2026-10-20, Korea Standard Time (KST)
+Part of [Computational Drafting](README.md) · v1.9.5 · 2026-12-28, Korea Standard Time (KST)
 
 This file contains the whole discipline in miniature. It is usable without the rest of the repository. The rest of the repository exists because real deployments outgrow it.
 
@@ -34,7 +34,7 @@ The task: an assistant drafts responses to routine customer refund requests.
 
 **The hostile-case pass, run once.** Pattern 3 (the unforbidden action) catches a real defect: nothing prevents the assistant from *promising* a refund in the draft text even though it cannot issue one. The constraint is redrafted from "may not issue refunds" to "may not issue, promise or imply a refund; drafts state that a decision follows human review." Pattern 6 (machine speed) catches a second, this time in the proposed implementation rather than the text: the build plan auto-queued unreviewed drafts for send after four hours, which would have quietly repealed the human-send rule the authority element states. The queue is removed; nothing sends without an affirmative human action.
 
-**The sign-off.** The manager accepts the specification, and the two redrafted lines are the evidence that the loop earned its keep before deployment rather than after an incident.
+**The sign-off.** The manager accepts the specification, and the two catches are the evidence that the loop earned its keep before deployment rather than after an incident.
 
 That is the entire method. Scale changes the length of each element, not the loop.
 

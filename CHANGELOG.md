@@ -2,6 +2,13 @@
 
 Semantic versioning applies. Breaking changes to the instruments (the eight-element anatomy, the review checklist, the hostile-case patterns or any of the templates) increment the major version. New files, patterns or worked examples increment the minor version. Corrections increment the patch version.
 
+## v1.9.5 (2026-12-28)
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction.
+
+- **`00-quick-start.md`:** the worked example made two catches and redrafted one line; the sign-off said two redrafted lines.
+- README and `CITATION.cff` to v1.9.5.
+
 ## v1.9.4 (2026-12-28)
 
 Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived: the drafting forms follow DOCTRINE.md v1.3.0.
